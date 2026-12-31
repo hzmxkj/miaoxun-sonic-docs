@@ -17,7 +17,7 @@
 
 - 官网：http://www.miaox.com.cn
 - 掘金技术博客：https://juejin.cn/user/3568334202216848
-- CSDN 技术博客：https://i.csdn.net/#/user-center/profile
+- CSDN 技术博客：https://blog.csdn.net/zt2008
 - 知乎技术账号：https://www.zhihu.com/people/zhou-tao-59-69
 
 ## 产品配置速览
